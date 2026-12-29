@@ -8,7 +8,7 @@ Paint a wall and a matching droid will drift towards it. In VR you can keep the 
 
 | Paint a droid | Red + blue = violet | Adjust your grip |
 |:---:|:---:|:---:|
-| [![A red shot hits a floating droid in front of colorful walls](hands.png?droid=1)](hands.png) | [![A blue droid turns violet after a red shot](mixing.png?droid=1)](mixing.png) | [![Hand size and left-hand angles](settings.png)](settings.png) |
+| [![A red shot hits a floating droid in front of colorful walls](https://github.com/WyldBitLabs/ChromaGun-VR/raw/7e1b67f86213a88658df1f130560a7b2e7075b6f/hands.png)](hands.png) | [![A blue droid turns violet after a red shot](https://github.com/WyldBitLabs/ChromaGun-VR/raw/7e1b67f86213a88658df1f130560a7b2e7075b6f/mixing.png)](mixing.png) | [![Hand size and left-hand angles](settings.png)](settings.png) |
 
 *In-game VR views captured with simulated controllers and brightened for desktop viewing.*
 
@@ -20,8 +20,6 @@ You need the Windows version of the original game, an OpenXR headset and two mot
 2. On a clean installation, extract the **contents** of [ChromaGunVR-0.1.2.zip](https://github.com/WyldBitLabs/ChromaGun-VR/releases/download/v0.1.2/ChromaGunVR-0.1.2.zip) next to `chromagun.exe`. You should see `BepInEx` and `winhttp.dll` beside the game. GitHub’s *Source code* archives contain the guides and screenshots.
 3. Connect the headset and both controllers, click **Play** in Steam and keep the game window focused. No launch options are needed. Face forward and click both sticks together to recenter.
 4. Point at the menu text and pull the right trigger. Walk up to the gun to pick it up. Color selection becomes available as you progress.
-
-**Optional Windows CMD shortcut** — With Steam running, enter `start "" "steam://rungameid/408650"` to launch the same installation.
 
 <details>
 <summary>Already using BepInEx or another mod?</summary>

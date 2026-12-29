@@ -8,7 +8,7 @@ Färbe eine Wand ein, um gleichfarbige Droiden anzulocken. In VR kannst du mit d
 
 | Droiden einfärben | Rot + Blau = Violett | Hände einstellen |
 |:---:|:---:|:---:|
-| [![Ein roter Schuss trifft einen schwebenden Droiden vor bunten Wänden](hands.png?droid=1)](hands.png) | [![Ein roter Treffer färbt einen blauen Droiden violett](mixing.png?droid=1)](mixing.png) | [![Handgröße und Ausrichtung](einstellungen.png)](einstellungen.png) |
+| [![Ein roter Schuss trifft einen schwebenden Droiden vor bunten Wänden](https://github.com/WyldBitLabs/ChromaGun-VR/raw/7e1b67f86213a88658df1f130560a7b2e7075b6f/hands.png)](hands.png) | [![Ein roter Treffer färbt einen blauen Droiden violett](https://github.com/WyldBitLabs/ChromaGun-VR/raw/7e1b67f86213a88658df1f130560a7b2e7075b6f/mixing.png)](mixing.png) | [![Handgröße und Ausrichtung](einstellungen.png)](einstellungen.png) |
 
 *Die VR-Spielbilder wurden mit simulierten Controllern aufgenommen und für die Anzeige am Monitor aufgehellt.*
 
@@ -20,8 +20,6 @@ Du brauchst die Windows-Version des ersten Teils, eine OpenXR-Brille und zwei VR
 2. Bei einer frischen Installation den **Inhalt** von [ChromaGunVR-0.1.2.zip](https://github.com/WyldBitLabs/ChromaGun-VR/releases/download/v0.1.2/ChromaGunVR-0.1.2.zip) direkt neben `chromagun.exe` entpacken. Dort sollten danach der Ordner `BepInEx` und die Datei `winhttp.dll` liegen. Die von GitHub erzeugten Archive mit der Bezeichnung *Source code* enthalten die Anleitungen und Bilder.
 3. Brille und Controller verbinden, in Steam **Spielen** wählen und das Spielfenster im Vordergrund lassen. Du brauchst keine Startoptionen. Schau geradeaus und drücke beide Sticks gleichzeitig, um die Sicht zu zentrieren.
 4. Zeige auf die Schrift im Menü und drücke den rechten Trigger. Geh zur Waffe, um sie aufzunehmen. Die Farbauswahl schaltet das Spiel später frei.
-
-**Optionaler Start über die Windows-Eingabeaufforderung** — Wenn Steam läuft, startet `start "" "steam://rungameid/408650"` dieselbe Installation.
 
 <details>
 <summary>BepInEx oder andere Mods sind bereits installiert?</summary>
