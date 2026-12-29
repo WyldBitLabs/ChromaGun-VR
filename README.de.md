@@ -6,9 +6,11 @@ Kostenlose, inoffizielle OpenXR-Mod für das erste [ChromaGun auf Steam](https:/
 
 Färbe eine Wand ein, um gleichfarbige Droiden anzulocken. In VR kannst du mit der rechten Hand schon auf die nächste Wand zielen und gleichzeitig einem Droiden mit dem Blick folgen. Schieße erst Rot und dann Blau auf dieselbe Fläche, um Violett zu mischen.
 
-| Mit rechts zielen | Farben mischen | Hände einstellen |
+| Droiden einfärben | Rot + Blau = Violett | Hände einstellen |
 |:---:|:---:|:---:|
-| [![Hände und Waffe in einer Testkammer](hands.png)](hands.png) | [![Blau trifft auf eine rote Wand](mixing.png)](mixing.png) | [![Handgröße und Ausrichtung](einstellungen.png)](einstellungen.png) |
+| [![Ein roter Schuss trifft einen schwebenden Droiden vor bunten Wänden](hands.png)](hands.png) | [![Ein roter Treffer färbt einen blauen Droiden violett](mixing.png)](mixing.png) | [![Handgröße und Ausrichtung](einstellungen.png)](einstellungen.png) |
+
+*Die VR-Spielbilder wurden mit simulierten Controllern aufgenommen und für die Anzeige am Monitor aufgehellt.*
 
 ## Installation
 

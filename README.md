@@ -6,9 +6,11 @@ Free, unofficial OpenXR mod for the original [ChromaGun on Steam](https://store.
 
 Paint a wall and a matching droid will drift towards it. In VR you can keep the ChromaGun trained on the next wall while you turn your head to watch the droid move. Try red and then blue on the same panel to make violet.
 
-| Aim with your right hand | Mix colors | Adjust your grip |
+| Paint a droid | Red + blue = violet | Adjust your grip |
 |:---:|:---:|:---:|
-| [![Hands and gun in a test chamber](hands.png)](hands.png) | [![Blue paint mixing with red on a wall](mixing.png)](mixing.png) | [![Hand size and left-hand angles](settings.png)](settings.png) |
+| [![A red shot hits a floating droid in front of colorful walls](hands.png)](hands.png) | [![A blue droid turns violet after a red shot](mixing.png)](mixing.png) | [![Hand size and left-hand angles](settings.png)](settings.png) |
+
+*In-game VR views captured with simulated controllers and brightened for desktop viewing.*
 
 ## Installation
 
