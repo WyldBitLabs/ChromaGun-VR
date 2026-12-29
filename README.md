@@ -8,7 +8,7 @@ Paint a wall and a matching droid will drift towards it. In VR you can keep the 
 
 | Paint a droid | Red + blue = violet | Adjust your grip |
 |:---:|:---:|:---:|
-| [![A red shot hits a floating droid in front of colorful walls](hands.png)](hands.png) | [![A blue droid turns violet after a red shot](mixing.png)](mixing.png) | [![Hand size and left-hand angles](settings.png)](settings.png) |
+| [![A red shot hits a floating droid in front of colorful walls](hands.png?droid=1)](hands.png) | [![A blue droid turns violet after a red shot](mixing.png?droid=1)](mixing.png) | [![Hand size and left-hand angles](settings.png)](settings.png) |
 
 *In-game VR views captured with simulated controllers and brightened for desktop viewing.*
 

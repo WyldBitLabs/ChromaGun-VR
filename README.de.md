@@ -8,7 +8,7 @@ Färbe eine Wand ein, um gleichfarbige Droiden anzulocken. In VR kannst du mit d
 
 | Droiden einfärben | Rot + Blau = Violett | Hände einstellen |
 |:---:|:---:|:---:|
-| [![Ein roter Schuss trifft einen schwebenden Droiden vor bunten Wänden](hands.png)](hands.png) | [![Ein roter Treffer färbt einen blauen Droiden violett](mixing.png)](mixing.png) | [![Handgröße und Ausrichtung](einstellungen.png)](einstellungen.png) |
+| [![Ein roter Schuss trifft einen schwebenden Droiden vor bunten Wänden](hands.png?droid=1)](hands.png) | [![Ein roter Treffer färbt einen blauen Droiden violett](mixing.png?droid=1)](mixing.png) | [![Handgröße und Ausrichtung](einstellungen.png)](einstellungen.png) |
 
 *Die VR-Spielbilder wurden mit simulierten Controllern aufgenommen und für die Anzeige am Monitor aufgehellt.*
 
